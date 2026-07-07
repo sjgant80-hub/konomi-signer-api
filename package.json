@@ -1,0 +1,19 @@
+{
+  "name": "@ai-native-solutions/konomi-signer-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP API proxy for konomi-signer · Sovereign Ed25519 trial signer · imported by every estate product's forge.html · key stays on laptop · MIT · ◊·κ=1",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/konomi-signer-api.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
